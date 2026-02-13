@@ -1,0 +1,7 @@
+{
+  "name": "MediStream Clinic Automation",
+  "description": "A comprehensive clinic management system featuring patient records, appointment scheduling, billing, and AI-powered medical assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
